@@ -3,8 +3,6 @@ This page displays prompts to sign in, sign up, and gives a bit of information a
 
 * GET '/'
 
-**/**
-
 ## Nav Bar
 This bar will show up at the top of the layout for most pages. Users can click links in the nav bar to login, demo login, register, view users, and ask questions
 
