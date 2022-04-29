@@ -5,3 +5,5 @@ Welcome to the EarthBnB wiki!
 [Front End Routes](./front-end-routes)
 
 [API Documentation](./api-documentation)
+
+[Database Schema](./DB-Schema)
