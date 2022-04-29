@@ -1,0 +1,7 @@
+Welcome to the EarthBnB wiki!
+
+[MVP Feature List](./mvp-feature-list)
+
+[Front End Routes](./front-end-routes)
+
+[API Documentation](./api-documentation)
